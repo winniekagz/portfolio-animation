@@ -4,6 +4,7 @@ import { CursorProvider } from "@/contexts/CursorContext";
 import { MenuProvider } from "@/contexts/MenuContext";
 import { PageStackProvider } from "@/components/providers/PageStackProvider";
 import { LenisProvider } from "@/components/providers/LenisProvider";
+import { HideOnMind } from "@/components/providers/HideOnMind";
 import {
   AnimatedMenu,
   CustomCursor,
@@ -91,13 +92,17 @@ export default function RootLayout({
             >
               Skip to main content
             </a>
-            <Navbar />
+            <HideOnMind>
+              <Navbar />
+            </HideOnMind>
             <main id="main-content">
               <PageStackProvider>
                 {children}
               </PageStackProvider>
             </main>
-            <SiteFooter />
+            <HideOnMind>
+              <SiteFooter />
+            </HideOnMind>
             <AnimatedMenu />
             <CustomCursor />
           </MenuProvider>

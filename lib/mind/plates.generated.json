@@ -1,0 +1,422 @@
+{
+  "explore": {
+    "src": "/mind/explore.webp",
+    "w": 494,
+    "h": 714,
+    "original": "character/explore.png",
+    "crop": [
+      0,
+      0,
+      247,
+      357
+    ],
+    "scale": 2,
+    "kb": 43,
+    "note": ""
+  },
+  "vision": {
+    "src": "/mind/vision.webp",
+    "w": 586,
+    "h": 682,
+    "original": "scenes/the_vision.png",
+    "crop": [
+      0,
+      0,
+      293,
+      341
+    ],
+    "scale": 2,
+    "kb": 60,
+    "note": ""
+  },
+  "study": {
+    "src": "/mind/study.webp",
+    "w": 524,
+    "h": 714,
+    "original": "character/study.png",
+    "crop": [
+      0,
+      0,
+      262,
+      357
+    ],
+    "scale": 2,
+    "kb": 54,
+    "note": ""
+  },
+  "engineering": {
+    "src": "/mind/engineering.webp",
+    "w": 400,
+    "h": 570,
+    "original": "scenes/engineering_in_mind.png",
+    "crop": [
+      0,
+      0,
+      200,
+      285
+    ],
+    "scale": 2,
+    "kb": 36,
+    "note": ""
+  },
+  "brain": {
+    "src": "/mind/brain.webp",
+    "w": 132,
+    "h": 380,
+    "original": "scenes/engineering_in_mind.png",
+    "crop": [
+      296,
+      86,
+      362,
+      276
+    ],
+    "scale": 2,
+    "kb": 11,
+    "note": "glowing brain + hand only (baked list text excluded)"
+  },
+  "decision": {
+    "src": "/mind/decision.webp",
+    "w": 422,
+    "h": 682,
+    "original": "scenes/decision_making.png",
+    "crop": [
+      0,
+      0,
+      211,
+      341
+    ],
+    "scale": 2,
+    "kb": 40,
+    "note": "character only; the decision diagram is rebuilt live in SVG"
+  },
+  "architecture": {
+    "src": "/mind/architecture.webp",
+    "w": 1032,
+    "h": 354,
+    "original": "scenes/architecture.png",
+    "crop": [
+      0,
+      164,
+      516,
+      341
+    ],
+    "scale": 2,
+    "kb": 60,
+    "note": ""
+  },
+  "process": {
+    "src": "/mind/process.webp",
+    "w": 526,
+    "h": 772,
+    "original": "scenes/the_process.png",
+    "crop": [
+      0,
+      0,
+      263,
+      386
+    ],
+    "scale": 2,
+    "kb": 57,
+    "note": ""
+  },
+  "lab": {
+    "src": "/mind/lab.webp",
+    "w": 552,
+    "h": 772,
+    "original": "scenes/the_lab.png",
+    "crop": [
+      0,
+      0,
+      276,
+      386
+    ],
+    "scale": 2,
+    "kb": 68,
+    "note": ""
+  },
+  "idea": {
+    "src": "/mind/idea.webp",
+    "w": 382,
+    "h": 570,
+    "original": "scenes/idea_to_impact.png",
+    "crop": [
+      0,
+      0,
+      191,
+      285
+    ],
+    "scale": 2,
+    "kb": 30,
+    "note": ""
+  },
+  "multi": {
+    "src": "/mind/multi.webp",
+    "w": 454,
+    "h": 772,
+    "original": "scenes/multidisciplinary_thinking.png",
+    "crop": [
+      0,
+      0,
+      227,
+      386
+    ],
+    "scale": 2,
+    "kb": 44,
+    "note": ""
+  },
+  "africa-map": {
+    "src": "/mind/africa-map.webp",
+    "w": 250,
+    "h": 432,
+    "original": "scenes/solving_for_africa.png",
+    "crop": [
+      251,
+      63,
+      376,
+      279
+    ],
+    "scale": 2,
+    "kb": 15,
+    "note": ""
+  },
+  "africa-hero": {
+    "src": "/mind/africa-hero.webp",
+    "w": 426,
+    "h": 714,
+    "original": "character/create_for_africa.png",
+    "crop": [
+      0,
+      0,
+      213,
+      357
+    ],
+    "scale": 2,
+    "kb": 32,
+    "note": ""
+  },
+  "workspace": {
+    "src": "/mind/workspace.webp",
+    "w": 1672,
+    "h": 941,
+    "original": "originals/a_cinematic_ultra_detailed_sci_fi_creative_worksp.png",
+    "crop": [
+      0,
+      0,
+      1672,
+      941
+    ],
+    "scale": 1,
+    "kb": 172,
+    "note": "native 1672x941, safe for full-bleed"
+  },
+  "desk": {
+    "src": "/mind/desk.webp",
+    "w": 1672,
+    "h": 941,
+    "original": "originals/a_cinematic_highly_detailed_stylized_cgi_portrai.png",
+    "crop": [
+      0,
+      0,
+      1672,
+      941
+    ],
+    "scale": 1,
+    "kb": 200,
+    "note": "native 1672x941, safe for full-bleed"
+  },
+  "portrait": {
+    "src": "/mind/portrait.webp",
+    "w": 970,
+    "h": 1166,
+    "original": "character/portrait.png",
+    "crop": [
+      0,
+      0,
+      485,
+      583
+    ],
+    "scale": 2,
+    "kb": 149,
+    "note": ""
+  },
+  "bg-explore": {
+    "src": "/mind/bg-explore.webp",
+    "w": 44,
+    "h": 64,
+    "original": "character/explore.png",
+    "crop": [
+      0,
+      0,
+      0.6,
+      1
+    ],
+    "scale": 0,
+    "kb": 0,
+    "note": "blurred colour field"
+  },
+  "bg-study": {
+    "src": "/mind/bg-study.webp",
+    "w": 47,
+    "h": 64,
+    "original": "character/study.png",
+    "crop": [
+      0,
+      0,
+      0.62,
+      1
+    ],
+    "scale": 0,
+    "kb": 0,
+    "note": "blurred colour field"
+  },
+  "bg-workspace": {
+    "src": "/mind/bg-workspace.webp",
+    "w": 64,
+    "h": 36,
+    "original": "originals/a_cinematic_ultra_detailed_sci_fi_creative_worksp.png",
+    "crop": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "scale": 0,
+    "kb": 0,
+    "note": "blurred colour field"
+  },
+  "bg-multi": {
+    "src": "/mind/bg-multi.webp",
+    "w": 43,
+    "h": 64,
+    "original": "scenes/multidisciplinary_thinking.png",
+    "crop": [
+      0,
+      0,
+      0.5,
+      1
+    ],
+    "scale": 0,
+    "kb": 0,
+    "note": "blurred colour field"
+  },
+  "bg-africa": {
+    "src": "/mind/bg-africa.webp",
+    "w": 47,
+    "h": 64,
+    "original": "character/create_for_africa.png",
+    "crop": [
+      0,
+      0,
+      0.64,
+      1
+    ],
+    "scale": 0,
+    "kb": 0,
+    "note": "blurred colour field"
+  },
+  "bg-collage": {
+    "src": "/mind/bg-collage.webp",
+    "w": 64,
+    "h": 43,
+    "original": "originals/a_cinematic_collage_of_nine_richly_detailed_scene.png",
+    "crop": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "scale": 0,
+    "kb": 0,
+    "note": "blurred colour field"
+  },
+  "face-thinking": {
+    "src": "/mind/face-thinking.webp",
+    "w": 238,
+    "h": 238,
+    "original": "character/expression_thinking.png",
+    "crop": [
+      0,
+      0,
+      119,
+      119
+    ],
+    "scale": 2,
+    "kb": 11,
+    "note": ""
+  },
+  "face-wonder": {
+    "src": "/mind/face-wonder.webp",
+    "w": 234,
+    "h": 240,
+    "original": "character/expression_wonder.png",
+    "crop": [
+      0,
+      0,
+      117,
+      120
+    ],
+    "scale": 2,
+    "kb": 10,
+    "note": ""
+  },
+  "face-smile": {
+    "src": "/mind/face-smile.webp",
+    "w": 234,
+    "h": 238,
+    "original": "character/expression_smile.png",
+    "crop": [
+      0,
+      0,
+      117,
+      119
+    ],
+    "scale": 2,
+    "kb": 11,
+    "note": ""
+  },
+  "face-surprise": {
+    "src": "/mind/face-surprise.webp",
+    "w": 234,
+    "h": 242,
+    "original": "character/expression_surprise.png",
+    "crop": [
+      0,
+      0,
+      117,
+      121
+    ],
+    "scale": 2,
+    "kb": 11,
+    "note": ""
+  },
+  "face-focus": {
+    "src": "/mind/face-focus.webp",
+    "w": 238,
+    "h": 240,
+    "original": "character/expression_focus.png",
+    "crop": [
+      0,
+      0,
+      119,
+      120
+    ],
+    "scale": 2,
+    "kb": 11,
+    "note": ""
+  },
+  "face-laugh": {
+    "src": "/mind/face-laugh.webp",
+    "w": 238,
+    "h": 242,
+    "original": "character/expression_laugh.png",
+    "crop": [
+      0,
+      0,
+      119,
+      121
+    ],
+    "scale": 2,
+    "kb": 11,
+    "note": ""
+  }
+}
